@@ -101,7 +101,9 @@
     "brace-expansion": "5.0.12",
     "zod": "^4.6.7",
     "follow-redirects": "^1.16.2",
-    "deepmerge": "4.1.2"
+    "deepmerge": "4.1.2",
+    "css-what": "^8.1.0",
+    "mongodb": "^7.10.0"
   },
   "private": true,
   "exports": {
